@@ -1270,7 +1270,6 @@ export type Database = {
         Args: { _email: string }
         Returns: boolean
       }
-      is_admin: { Args: never; Returns: boolean }
       story_subscriber_email_exists: {
         Args: { _email: string }
         Returns: boolean
